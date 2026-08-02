@@ -110,7 +110,7 @@ async def start(update: Update, context: ContextTypes.DEFAULT_TYPE):
         "Here's what I can do:\n"
         "• Send me any text in *any language* and I'll translate it to English.\n"
         "• /translate <text> — translate text to English\n"
-        "• /to <lang_code> <text> — translate English into another language "
+        "• /to <lang-code> <text> — translate English into another language "
         "(e.g. `/to fr Good morning`)\n"
         "• /learn — get a new English vocabulary word\n"
         "• /quiz — take a quick vocabulary quiz\n"
